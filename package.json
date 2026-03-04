@@ -1,0 +1,35 @@
+{
+  "name": "point-cloud-viewer-tbea",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "百万级点云流畅渲染 - 特变电工 3D R&D 技术栈展示项目",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "postinstall": "node scripts/copy-draco.js",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "gen:samples": "node scripts/generate-sample-data.js",
+    "download:gltf": "node scripts/download-samples.js"
+  },
+  "dependencies": {
+    "potree-core": "^2.0.12",
+    "onnxruntime-web": "^1.16.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "three": "^0.160.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@types/three": "^0.168.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}

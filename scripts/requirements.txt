@@ -1,0 +1,2 @@
+# LAS/LAZ 转换脚本依赖
+laspy[lazrs]>=2.5.0
